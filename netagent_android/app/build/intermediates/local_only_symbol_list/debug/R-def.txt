@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+id errorText
+id intervalInput
+id loginButton
+id passwordInput
+id provisioningKeyInput
+id serverIpInput
+id startButton
+id statusText
+id stopButton
+id titleText
+id usernameInput
+layout activity_login
+layout activity_main
+string app_name
+style Theme.NetAgent

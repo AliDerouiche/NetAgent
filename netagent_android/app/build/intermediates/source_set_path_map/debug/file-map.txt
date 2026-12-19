@@ -1,0 +1,34 @@
+com.epidor.netagent.app-lifecycle-livedata-2.6.1-0 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\0222907377f8df43e40801e0e7aa268e\transformed\lifecycle-livedata-2.6.1\res
+com.epidor.netagent.app-cardview-1.0.0-1 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\16ff749a358ede427008aa87570b57f7\transformed\cardview-1.0.0\res
+com.epidor.netagent.app-appcompat-1.6.1-2 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\1a17623bd80e0e7bb67f6d911051c88a\transformed\appcompat-1.6.1\res
+com.epidor.netagent.app-jetified-profileinstaller-1.3.0-3 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\1cbbfffd256a4ca0e27ed553f9dcc9f1\transformed\jetified-profileinstaller-1.3.0\res
+com.epidor.netagent.app-jetified-emoji2-views-helper-1.2.0-4 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\23e1664fdc07c4ffae2156c75449d03d\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.epidor.netagent.app-material-1.11.0-5 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\29c4ca82b82e878a18da1e5e1056ce9d\transformed\material-1.11.0\res
+com.epidor.netagent.app-core-runtime-2.2.0-6 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\2d8d40927349288c1aaf7da38c19a337\transformed\core-runtime-2.2.0\res
+com.epidor.netagent.app-jetified-core-ktx-1.12.0-7 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\3d47aa7fc7d3ef7c96adca23f520c97a\transformed\jetified-core-ktx-1.12.0\res
+com.epidor.netagent.app-jetified-annotation-experimental-1.3.0-8 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\3f5e4e0e4b012146db4448a58ea12b48\transformed\jetified-annotation-experimental-1.3.0\res
+com.epidor.netagent.app-lifecycle-viewmodel-2.6.1-9 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\437c095ac1073acacb2a11508340baef\transformed\lifecycle-viewmodel-2.6.1\res
+com.epidor.netagent.app-jetified-emoji2-1.2.0-10 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\65d3f38122963991093b182f4c2e9c37\transformed\jetified-emoji2-1.2.0\res
+com.epidor.netagent.app-core-1.12.0-11 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\6922351435ea8f9c85ba8a86e1edafee\transformed\core-1.12.0\res
+com.epidor.netagent.app-jetified-viewpager2-1.0.0-12 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\69c79cc8b1a430f6f5398e0d765f1465\transformed\jetified-viewpager2-1.0.0\res
+com.epidor.netagent.app-lifecycle-runtime-2.6.1-13 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\75b29730d3da578b328d2bfc2e987ecc\transformed\lifecycle-runtime-2.6.1\res
+com.epidor.netagent.app-fragment-1.3.6-14 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\7d1c62cb2fa6b9e6658dd828e5e3bf23\transformed\fragment-1.3.6\res
+com.epidor.netagent.app-recyclerview-1.1.0-15 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\91eb0695e7e628ae06b91ca427fa2ded\transformed\recyclerview-1.1.0\res
+com.epidor.netagent.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-16 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\9af2c18900a6378eb42cdd009867878b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.epidor.netagent.app-transition-1.2.0-17 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\9b259870a6e067295bc5453afd510101\transformed\transition-1.2.0\res
+com.epidor.netagent.app-jetified-savedstate-1.2.1-18 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\9d60b6fc68fb09b78df1627089faa17d\transformed\jetified-savedstate-1.2.1\res
+com.epidor.netagent.app-constraintlayout-2.0.1-19 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\a8a2b9e42d9f229c72a34e3257965d0d\transformed\constraintlayout-2.0.1\res
+com.epidor.netagent.app-lifecycle-livedata-core-2.6.1-20 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\ab83be947f9f7e80a2f3bf5b2b98c190\transformed\lifecycle-livedata-core-2.6.1\res
+com.epidor.netagent.app-drawerlayout-1.1.1-21 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\c30cc2d317fc21c58c8baec77c905553\transformed\drawerlayout-1.1.1\res
+com.epidor.netagent.app-coordinatorlayout-1.1.0-22 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\c790657703540e7b4a492cacddef89b2\transformed\coordinatorlayout-1.1.0\res
+com.epidor.netagent.app-jetified-activity-1.8.0-23 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\e58eeefbfb5eee89b2b38eef2f0c22ce\transformed\jetified-activity-1.8.0\res
+com.epidor.netagent.app-jetified-lifecycle-process-2.6.1-24 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\ecbba253c2d620f75e51071761e0b4b1\transformed\jetified-lifecycle-process-2.6.1\res
+com.epidor.netagent.app-jetified-appcompat-resources-1.6.1-25 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\f5797652dcc557e09b46c8cdd4dc12d7\transformed\jetified-appcompat-resources-1.6.1\res
+com.epidor.netagent.app-jetified-startup-runtime-1.1.1-26 C:\Users\ali\.gradle\caches\9.0-milestone-1\transforms\fb9e1e6b307e5979d9aca56a919c2141\transformed\jetified-startup-runtime-1.1.1\res
+com.epidor.netagent.app-pngs-27 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\generated\res\pngs\debug
+com.epidor.netagent.app-resValues-28 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\generated\res\resValues\debug
+com.epidor.netagent.app-packageDebugResources-29 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.epidor.netagent.app-packageDebugResources-30 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.epidor.netagent.app-merged_res-31 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\intermediates\merged_res\debug
+com.epidor.netagent.app-debug-32 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\src\debug\res
+com.epidor.netagent.app-main-33 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\src\main\res

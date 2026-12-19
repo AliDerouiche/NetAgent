@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.epidor.netagent.app-mergeDebugResources-29:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ali\\.gradle\\caches\\9.0-milestone-1\\transforms\\29c4ca82b82e878a18da1e5e1056ce9d\\transformed\\material-1.11.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "64",
+                        "endOffsets": "115"
+                    }
+                }
+            ]
+        }
+    ]
+}

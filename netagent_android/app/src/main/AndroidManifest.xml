@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Réseau -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- Inventaire applicatif : nécessaire depuis Android 11 (API 30) pour voir
+         la liste complète des apps installées via PackageManager. Restriction
+         Play Store uniquement -> sans impact, NetAgent est un APK distribué
+         en interne, jamais publié sur le Play Store. -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
+    <!-- SIM / opérateur / type de réseau mobile (Android 10+ exige cette
+         permission pour getNetworkType() ; best-effort, gérée avec try/catch
+         si refusée). -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <!-- Persistance du service : redémarrage auto après reboot + demande
+         d'exemption de la mise en veille agressive (Doze). N'empêche PAS
+         un Force Arrêt manuel depuis Paramètres > Applications — c'est
+         volontaire, c'est le seul moyen d'arrêt qui doit rester possible. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- Nécessaire pour lire le SSID/BSSID depuis Android 8+ -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Nécessaire pour lire l'état Bluetooth depuis Android 12+ -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+
+    <!-- Service en avant-plan -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+    <!-- Notification (obligatoire Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:label="NetAgent"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.NetAgent">
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <service
+            android:name=".NetworkMonitorService"
+            android:foregroundServiceType="dataSync"
+            android:stopWithTask="false"
+            android:exported="false" />
+
+        <!-- Redémarre le service de surveillance après un reboot de la
+             tablette, sans intervention de l'utilisateur. -->
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true"
+            android:enabled="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+</manifest>

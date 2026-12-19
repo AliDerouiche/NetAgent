@@ -1,0 +1,4 @@
+com.epidor.netagent.test.app-androidTest-0 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\generated\res\resValues\androidTest\debug
+com.epidor.netagent.test.app-mergeDebugAndroidTestResources-1 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.epidor.netagent.test.app-mergeDebugAndroidTestResources-2 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.epidor.netagent.test.app-merged_res-3 C:\Users\ali\Desktop\NetAgent Last Version\netagent_android_updated_5\app\build\intermediates\merged_res\debugAndroidTest

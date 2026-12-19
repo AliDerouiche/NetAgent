@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.epidor.netagent.app-mergeDebugResources-29:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ali\\.gradle\\caches\\9.0-milestone-1\\transforms\\1a17623bd80e0e7bb67f6d911051c88a\\transformed\\appcompat-1.6.1\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

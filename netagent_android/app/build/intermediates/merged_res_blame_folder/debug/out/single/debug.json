@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.epidor.netagent.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.epidor.netagent.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.epidor.netagent.app-merged_res-31:/layout_activity_login.xml.flat",
+        "source": "com.epidor.netagent.app-main-33:/layout/activity_login.xml"
+    }
+]
